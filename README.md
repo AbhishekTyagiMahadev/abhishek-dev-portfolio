@@ -1,12 +1,8 @@
 # 👋 Hi, I'm Abhishek Tyagi
 
-<<<<<<< HEAD
-**Full Stack Developer** | MCA Student @ AKTU | JavaScript · React.js · Node.js · REST APIs
-=======
-**Full Stack Web Developer** | MCA @ AKTU | JavaScript · React.js · Node.js · REST APIs
->>>>>>> 9c3929be1e78c7dd6acb228ddee888462fa81701
+**Full Stack Developer** | MCA Student @ AKTU | Java · Spring Boot · React.js · PostgreSQL · REST APIs
 
-> Independently designed, built, and deployed four production-grade applications spanning frontend, backend, AI integration, and cloud deployment.
+> Independently designed, built, and deployed five production-grade applications spanning frontend, backend, AI integration, and cloud deployment.
 
 📞 +91 6398050556 &nbsp;|&nbsp; 📧 [abhishektyagi250342@gmail.com](mailto:abhishektyagi250342@gmail.com) &nbsp;|&nbsp; 💼 [LinkedIn](https://www.linkedin.com/in/abhishek-tyagi-b17463305/) &nbsp;|&nbsp; 🐙 [GitHub](https://github.com/AbhishekTyagiMahadev)
 
@@ -20,9 +16,15 @@ I'm a hands-on Full Stack Developer specializing in **JavaScript, React.js, Node
 
 ## 💼 Experience
 
+**Full-Stack Developer Intern** — Infosys Springboard Virtual Internship 7.0 (Remote) &nbsp;|&nbsp; *Jul 2026 – Sep 2026*
+
+- Built **JalTrack**, a water consumption & billing platform for apartment communities, using Spring Boot, React.js, and PostgreSQL — [live](https://jaltrack.vercel.app)
+- Normalized PostgreSQL schema with Flyway migrations and JPA; JWT auth and role-based access control in Spring Security 6 (Super Admin, Community Admin, Resident)
+- Tiered-tariff billing engine, leak/usage-threshold alerts, PDF invoices, and a documented REST API layer
+
 **Independent Full Stack Developer** — Self-Directed Product Development &nbsp;|&nbsp; *Jul 2025 – Present*
 
-- Independently designed, built, and deployed 4 production-grade applications spanning frontend, backend, AI integration, and cloud infrastructure
+- Independently designed, built, and deployed 5 production-grade applications spanning frontend, backend, AI integration, and cloud infrastructure
 - Built and deployed **CVisionAI**, a zero-backend AI resume analyzer, using serverless auth, storage, and AI inference via the Puter.js SDK — containerized with Docker and deployed to Netlify
 - Engineered **Shoplane**, a full-scale e-commerce platform, and **NewsBreeze**, a multi-category news aggregator with NLP-based summarization
 - Maintained clean Git histories and public repositories across all projects, with live deployments on Vercel and Netlify
@@ -33,7 +35,7 @@ I'm a hands-on Full Stack Developer specializing in **JavaScript, React.js, Node
 
 | Degree | Institution | Period | Score |
 |--------|-------------|--------|-------|
-| **MCA** — Master of Computer Applications | Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow | Jul 2025 – Jun 2027 | SGPA 7.96/10 (Sem 1) |
+| **MCA** — Master of Computer Applications | Dr. A.P.J. Abdul Kalam Technical University (AKTU), Lucknow | Jul 2025 – Jun 2027 | CGPA 7.6 (1st Year) · SGPA 7.96 (Sem 1) |
 | **B.Sc.** — Computer Science | Chaudhary Charan Singh University (CCSU), Meerut | Jul 2022 – Jun 2025 | 75% |
 
 ---
@@ -47,20 +49,32 @@ I'm a hands-on Full Stack Developer specializing in **JavaScript, React.js, Node
 `React.js` `React Hooks` `React Router v7` `Tailwind CSS` `Bootstrap` `DOM Manipulation`
 
 ### Backend Development
-`Node.js` `Express.js` `Spring Boot` `RESTful API Design` `Fetch API`
+`Spring Boot` `Spring Security 6` `JWT` `JPA` `Node.js` `Express.js` `RESTful API Design` `Fetch API`
 
 ### Databases & Storage
-`MongoDB` `MySQL` `SQL`
+`PostgreSQL` `Flyway` `MongoDB` `MySQL` `SQL`
 
 ### Tools & Platforms
-`Git` `GitHub` `Vite` `Zustand` `Postman` `VS Code`
+`Git` `GitHub` `Maven` `Docker` `Vite` `Zustand` `Postman` `Vercel` `Render` `VS Code` `IntelliJ IDEA`
 
 ### Concepts
-`Data Structures & Algorithms` `OOP` `System Design` `Responsive Design`
+`Data Structures & Algorithms` `OOP` `Role-Based Access Control` `System Design` `Responsive Design`
 
 ---
 
 ## 🚀 Projects
+
+### 💧 JalTrack — Water Management & Billing Platform
+**Spring Boot · Spring Security 6 · React.js · PostgreSQL · Flyway · JWT** &nbsp;|&nbsp; *Jul – Sep 2026*
+&nbsp;·&nbsp; [🌐 Live](https://jaltrack.vercel.app)
+
+Full-stack platform for managing water consumption and billing in apartment communities, built during the Infosys Springboard Virtual Internship 7.0.
+
+- **Secure Auth & RBAC:** JWT + Spring Security 6 with Super Admin, Community Admin, and Resident roles
+- **Billing Engine:** Tiered tariffs with shared/common-area cost apportioning, plus automated leak/usage alerts
+- **Dashboards & Invoices:** React.js resident dashboard and admin panel, downloadable PDF invoices, documented REST APIs
+
+---
 
 ### 🧠 CVisionAI — AI Resume Analyzer
 **React.js · TypeScript · Tailwind CSS · Puter.js · Vite · Zustand · Docker** &nbsp;|&nbsp; *2025*
@@ -103,7 +117,7 @@ Full-scale e-commerce platform built with zero external frameworks — pure vani
 
 ### 💻 Personal Portfolio
 **HTML5 · CSS3 · JavaScript · Vercel** &nbsp;|&nbsp; *2025*
-&nbsp;·&nbsp; [🌐 Live](#) &nbsp;·&nbsp; [🐙 GitHub](https://github.com/AbhishekTyagiMahadev)
+&nbsp;·&nbsp; [🌐 Live](https://abhishek-dev-portfolio-psi.vercel.app/) &nbsp;·&nbsp; [🐙 GitHub](https://github.com/AbhishekTyagiMahadev)
 
 A production developer portfolio built on a pure vanilla stack, featuring a custom CSS cursor, scroll-triggered reveal animations, and a fully responsive, accessible layout.
 
@@ -125,9 +139,10 @@ A production developer portfolio built on a pure vanilla stack, featuring a cust
 
 ## 🏆 Achievements & Activities
 
-- 🏗️ **Full Stack Development** — Independently architected and shipped 4 production-deployed web applications spanning frontend, backend, and cloud infrastructure without formal industry mentorship
+- 🏗️ **Full Stack Development** — Independently architected and shipped 5 production-deployed web applications spanning frontend, backend, and cloud infrastructure without formal industry mentorship
 - 📚 **Self-Directed Learning** — Mastered frontend and backend technologies through online coursework and project-based learning while maintaining strong academic performance across two degree programs
-- 🎓 **Academic Excellence** — Achieved SGPA of 7.96/10 in Sem 1 of MCA and 75% in B.Sc. Computer Science
+- 🎓 **Academic Excellence** — Achieved CGPA 7.6 in MCA 1st Year (SGPA 7.96/10 in Sem 1) and 75% in B.Sc. Computer Science
+- 💼 **Infosys Springboard Virtual Internship 7.0** — Completed a full-stack internship (Jul–Sep 2026) delivering JalTrack
 - 🔧 **Version Control** — Uses Git and GitHub for all projects, maintaining clean commit histories and publicly accessible repositories
 - 🗣️ **Soft Skills Training** — Completed a 165-hour Soft Skill Development Program (UNXT) through the SGBS Unnati Foundation
 
